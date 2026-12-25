@@ -80,6 +80,12 @@ Consultez le document PDF pour retrouver les explications et les commandes utili
 
 \- Utiliser UFW pour contrôler les connexions réseau.
 
+## Vérifications de sécurité
+
+- Vérifier que l'authentification par clé SSH fonctionne.
+- Vérifier les permissions du dossier `.ssh`.
+- Vérifier la configuration du pare-feu UFW.
+
 
 
 \## Auteur
